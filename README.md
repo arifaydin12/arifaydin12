@@ -2,7 +2,7 @@
 
 ![Arif Enes Aydin — Computer Science & Systems Engineering](assets/cs-banner.svg)
 
-I build **zero-dependency systems software in C++20** alongside **full-stack web and cross-platform applications**. My current focus is on foundational Computer Science engineering — storage engines, distributed consensus protocols, programming-language runtimes, and algorithm benchmarks — backed by deterministic unit suites, differential fuzzing, formal invariant checking, sanitizers, and reproducible performance measurements.
+I build **zero-dependency systems software in C++20**, **ACID financial infrastructure in Python**, and **full-stack web and cross-platform applications**. My current focus is on foundational Computer Science engineering — storage engines, distributed consensus protocols, double-entry ledgers, and verifiable systems — backed by deterministic unit suites, differential fuzzing, formal invariant checking, sanitizers, and reproducible performance measurements.
 
 ![C++20](https://img.shields.io/badge/C%2B%2B-20-00599C?logo=cplusplus&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
@@ -16,10 +16,11 @@ I build **zero-dependency systems software in C++20** alongside **full-stack web
 
 ---
 
-## Core Computer Science & Systems Projects
+## Core Computer Science, Systems & Enterprise Projects
 
 | Project | Architecture & CS Concepts | Stack | Verification |
 | --- | --- | --- | --- |
+| [**ledgerflow-treasury**](https://github.com/arifaydin12/ledgerflow-treasury) | Zero-dependency **enterprise double-entry financial ledger**: ACID SQLite WAL transactions, idempotency keys (`HTTP 409` conflict guard), tamper-evident SHA-256 hash-chained audit log, fixed-point multi-currency FX clearing, automated bank reconciliation, and embedded Web Operations Console | Python 3, SQLite WAL, HTML/JS | 7/7 unit, SQL-tamper & REST router suites, `2,375.8 ops/s` ACID postings, `13.15 ms` 1k-row reconciliation |
 | [**raft-consensus-sim**](https://github.com/arifaydin12/raft-consensus-sim) | Deterministic **Raft distributed consensus engine** & fault-injection simulator: leader election, Section 5.4.1 up-to-date log guard, `AppendEntries` conflict backtracking, split-brain partition/recovery, and live SVG cluster timeline export | C++20, GNU Make | 7/7 protocol + 10-seed chaos fuzz suites verifying 4 Raft safety invariants/tick, UBSan/ASan |
 | [**lsmkv-engine**](https://github.com/arifaydin12/lsmkv-engine) | Zero-dependency **LSM-Tree** key-value storage engine: SkipList MemTable, IEEE 802.3 CRC32 Write-Ahead Log with crash tail recovery, immutable SSTables with sparse key indexes, double-hashed Bloom filters (FNV-1a + SplitMix64), and K-way min-heap compaction | C++20, GNU Make | 7/7 deterministic + `std::map` differential fuzz suites, UBSan/ASan, CI on Linux & macOS |
 
